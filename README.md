@@ -1,1 +1,3 @@
-# tds-ga6-chart-1797459489
+# GA6 Question 2: The chart without a CSV
+
+Automated extraction report and output values.
